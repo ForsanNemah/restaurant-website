@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مطعم نجوم سد مأرب - أشهى الأطباق اليمنية الأصيلة</title>
+    
+    <!-- Bootstrap RTL CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts - Tajawal -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+        <div class="container">
+           <a class="navbar-brand d-flex align-items-center fw-bold fs-3" href="#home">
+    <img src="images/logo.png" alt="شعار مطعم نجوم سد مأرب" class="me-2" height="40">
+    <i class="fas fa-star text-warning me-2"></i>
+    مطعم نجوم سد مأرب
+</a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">الرئيسية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#menu">القائمة</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">من نحن</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">تواصل/حجز</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay">
+            <div class="container">
+                <div class="row align-items-center min-vh-100">
+                    <div class="col-lg-6">
+                        <div class="hero-content text-white">
+                            <h1 class="display-4 fw-bold mb-4">
+                                أهلاً وسهلاً بكم في
+                                <span class="text-warning">مطعم نجوم سد مأرب</span>
+                            </h1>
+                            <p class="lead mb-4">
+                                نقدم لكم أشهى الأطباق اليمنية الأصيلة بنكهات تراثية عريقة وجودة عالية
+                                في أجواء مريحة وخدمة متميزة
+                            </p>
+                            <a href="#menu" class="btn btn-warning btn-lg px-5 py-3">
+                                <i class="fas fa-utensils me-2"></i>
+                                تصفح القائمة
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="hero-image">
+                            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
+                                 alt="مطعم نجوم سد مأرب" class="img-fluid rounded shadow-lg">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="about-content">
+                        <h2 class="section-title mb-4">من نحن</h2>
+                        <p class="lead mb-4">
+                            مطعم نجوم سد مأرب هو وجهتكم المثالية لتذوق أشهى الأطباق اليمنية الأصيلة. 
+                            نحن نفخر بتقديم تجربة طعام استثنائية تجمع بين النكهات التراثية العريقة والجودة العالية.
+                        </p>
+                        <p class="mb-4">
+                            يقع مطعمنا في قلب المدينة، ويتميز بأجوائه الدافئة والمريحة التي تجعل كل زيارة 
+                            تجربة لا تُنسى. فريقنا من الطهاة المهرة يحرص على إعداد كل طبق بعناية فائقة 
+                            باستخدام أجود المكونات الطازجة.
+                        </p>
+                        <div class="features">
+                            <div class="feature-item mb-3">
+                                <i class="fas fa-check-circle text-success me-2"></i>
+                                أطباق يمنية أصيلة ومتنوعة
+                            </div>
+                            <div class="feature-item mb-3">
+                                <i class="fas fa-check-circle text-success me-2"></i>
+                                مكونات طازجة وعالية الجودة
+                            </div>
+                            <div class="feature-item mb-3">
+                                <i class="fas fa-check-circle text-success me-2"></i>
+                                خدمة سريعة ومتميزة
+                            </div>
+                            <div class="feature-item mb-3">
+                                <i class="fas fa-check-circle text-success me-2"></i>
+                                أجواء مريحة وعائلية
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
+                             alt="عن المطعم" class="img-fluid rounded shadow">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">قائمة الطعام</h2>
+                <p class="lead">تذوقوا أشهى الأطباق اليمنية الأصيلة</p>
+            </div>
+
+            <!-- Menu Categories -->
+            <div class="menu-categories">
+                <!-- الدجاج -->
+                <div class="menu-category mb-5">
+                    <h3 class="category-title text-center mb-4">
+                        <i class="fas fa-drumstick-bite text-warning me-2"></i>
+                        الدجاج
+                    </h3>
+                    <div class="row">
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1598103442097-8b74394b95c6?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="دجاج مندي">
+                                <div class="card-body">
+                                    <h5 class="card-title">دجاج مندي</h5>
+                                    <p class="card-text">دجاج طري مطبوخ بالطريقة التقليدية مع الأرز البسمتي والبهارات الخاصة</p>
+                                    <div class="price-tag">
+                                        <span class="price">2500 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1562967914-608f82629710?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="دجاج كبسة">
+                                <div class="card-body">
+                                    <h5 class="card-title">دجاج كبسة</h5>
+                                    <p class="card-text">دجاج مطبوخ مع الأرز والخضار والبهارات العربية الأصيلة</p>
+                                    <div class="price-tag">
+                                        <span class="price">2200 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1604503468506-a8da13d82791?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="دجاج مشوي">
+                                <div class="card-body">
+                                    <h5 class="card-title">دجاج مشوي</h5>
+                                    <p class="card-text">دجاج مشوي على الفحم مع التتبيلة الخاصة والخضار المشوية</p>
+                                    <div class="price-tag">
+                                        <span class="price">2000 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- اللحوم -->
+                <div class="menu-category mb-5">
+                    <h3 class="category-title text-center mb-4">
+                        <i class="fas fa-hamburger text-warning me-2"></i>
+                        اللحوم
+                    </h3>
+                    <div class="row">
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="لحم مندي">
+                                <div class="card-body">
+                                    <h5 class="card-title">لحم مندي</h5>
+                                    <p class="card-text">لحم غنم طري مطبوخ بالطريقة التقليدية مع الأرز والبهارات</p>
+                                    <div class="price-tag">
+                                        <span class="price">3500 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="لحم كبسة">
+                                <div class="card-body">
+                                    <h5 class="card-title">لحم كبسة</h5>
+                                    <p class="card-text">لحم غنم مطبوخ مع الأرز والخضار والبهارات العربية</p>
+                                    <div class="price-tag">
+                                        <span class="price">3200 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1558030006-450675393462?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="لحم مشوي">
+                                <div class="card-body">
+                                    <h5 class="card-title">لحم مشوي</h5>
+                                    <p class="card-text">قطع لحم مشوية على الفحم مع التتبيلة الخاصة</p>
+                                    <div class="price-tag">
+                                        <span class="price">3000 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- الذبائح -->
+                <div class="menu-category mb-5">
+                    <h3 class="category-title text-center mb-4">
+                        <i class="fas fa-cut text-warning me-2"></i>
+                        الذبائح
+                    </h3>
+                    <div class="row">
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="خروف كامل">
+                                <div class="card-body">
+                                    <h5 class="card-title">خروف كامل</h5>
+                                    <p class="card-text">خروف كامل مشوي أو مندي للمناسبات والولائم الكبيرة</p>
+                                    <div class="price-tag">
+                                        <span class="price">45000 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1574781330855-d0db0cc6a79c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="نصف خروف">
+                                <div class="card-body">
+                                    <h5 class="card-title">نصف خروف</h5>
+                                    <p class="card-text">نصف خروف مطبوخ بالطريقة التقليدية مع الأرز</p>
+                                    <div class="price-tag">
+                                        <span class="price">25000 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="ربع خروف">
+                                <div class="card-body">
+                                    <h5 class="card-title">ربع خروف</h5>
+                                    <p class="card-text">ربع خروف مندي أو مشوي مع الأرز والسلطة</p>
+                                    <div class="price-tag">
+                                        <span class="price">15000 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- الإيدامات -->
+                <div class="menu-category mb-5">
+                    <h3 class="category-title text-center mb-4">
+                        <i class="fas fa-bowl-food text-warning me-2"></i>
+                        الإيدامات
+                    </h3>
+                    <div class="row">
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="فاصوليا">
+                                <div class="card-body">
+                                    <h5 class="card-title">فاصوليا</h5>
+                                    <p class="card-text">فاصوليا مطبوخة بالطماطم واللحم والبهارات اليمنية</p>
+                                    <div class="price-tag">
+                                        <span class="price">1200 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="عدس">
+                                <div class="card-body">
+                                    <h5 class="card-title">عدس</h5>
+                                    <p class="card-text">شوربة عدس غنية بالخضار والبهارات الطبيعية</p>
+                                    <div class="price-tag">
+                                        <span class="price">800 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="ملوخية">
+                                <div class="card-body">
+                                    <h5 class="card-title">ملوخية</h5>
+                                    <p class="card-text">ملوخية خضراء مطبوخة باللحم والدجاج</p>
+                                    <div class="price-tag">
+                                        <span class="price">1500 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- المطبق -->
+                <div class="menu-category mb-5">
+                    <h3 class="category-title text-center mb-4">
+                        <i class="fas fa-layer-group text-warning me-2"></i>
+                        المطبق
+                    </h3>
+                    <div class="row">
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="مطبق لحم">
+                                <div class="card-body">
+                                    <h5 class="card-title">مطبق لحم</h5>
+                                    <p class="card-text">مطبق محشو باللحم والخضار والبيض</p>
+                                    <div class="price-tag">
+                                        <span class="price">1800 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="مطبق دجاج">
+                                <div class="card-body">
+                                    <h5 class="card-title">مطبق دجاج</h5>
+                                    <p class="card-text">مطبق محشو بالدجاج والخضار والبيض</p>
+                                    <div class="price-tag">
+                                        <span class="price">1500 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="مطبق خضار">
+                                <div class="card-body">
+                                    <h5 class="card-title">مطبق خضار</h5>
+                                    <p class="card-text">مطبق محشو بالخضار المشكلة والبيض</p>
+                                    <div class="price-tag">
+                                        <span class="price">1000 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- الأسماك -->
+                <div class="menu-category mb-5">
+                    <h3 class="category-title text-center mb-4">
+                        <i class="fas fa-fish text-warning me-2"></i>
+                        الأسماك
+                    </h3>
+                    <div class="row">
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1544943910-4c1dc44aab44?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="سمك مشوي">
+                                <div class="card-body">
+                                    <h5 class="card-title">سمك مشوي</h5>
+                                    <p class="card-text">سمك طازج مشوي مع الخضار والأرز الأبيض</p>
+                                    <div class="price-tag">
+                                        <span class="price">2800 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1559847844-d721426d6edc?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="سمك مقلي">
+                                <div class="card-body">
+                                    <h5 class="card-title">سمك مقلي</h5>
+                                    <p class="card-text">سمك مقلي ذهبي مقرمش مع السلطة والأرز</p>
+                                    <div class="price-tag">
+                                        <span class="price">2500 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="سمك كاري">
+                                <div class="card-body">
+                                    <h5 class="card-title">سمك كاري</h5>
+                                    <p class="card-text">سمك مطبوخ بصلصة الكاري والخضار</p>
+                                    <div class="price-tag">
+                                        <span class="price">3000 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- السلطات -->
+                <div class="menu-category mb-5">
+                    <h3 class="category-title text-center mb-4">
+                        <i class="fas fa-leaf text-warning me-2"></i>
+                        السلطات
+                    </h3>
+                    <div class="row">
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="سلطة خضراء">
+                                <div class="card-body">
+                                    <h5 class="card-title">سلطة خضراء</h5>
+                                    <p class="card-text">سلطة طازجة من الخضار الورقية والطماطم والخيار</p>
+                                    <div class="price-tag">
+                                        <span class="price">600 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="سلطة يمنية">
+                                <div class="card-body">
+                                    <h5 class="card-title">سلطة يمنية</h5>
+                                    <p class="card-text">سلطة تقليدية بالطماطم والبصل والفلفل الحار</p>
+                                    <div class="price-tag">
+                                        <span class="price">500 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1546793665-c74683f339c1?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="سلطة فتوش">
+                                <div class="card-body">
+                                    <h5 class="card-title">سلطة فتوش</h5>
+                                    <p class="card-text">سلطة فتوش بالخبز المحمص والخضار المشكلة</p>
+                                    <div class="price-tag">
+                                        <span class="price">800 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- الأطباق الرئيسية -->
+                <div class="menu-category mb-5">
+                    <h3 class="category-title text-center mb-4">
+                        <i class="fas fa-utensils text-warning me-2"></i>
+                        الأطباق الرئيسية
+                    </h3>
+                    <div class="row">
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1563379091339-03246963d96c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="زربيان">
+                                <div class="card-body">
+                                    <h5 class="card-title">زربيان</h5>
+                                    <p class="card-text">أرز زربيان بالدجاج أو اللحم مع البهارات الخاصة</p>
+                                    <div class="price-tag">
+                                        <span class="price">2800 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="حنيذ">
+                                <div class="card-body">
+                                    <h5 class="card-title">حنيذ</h5>
+                                    <p class="card-text">لحم حنيذ مطبوخ في التنور مع الأرز الأبيض</p>
+                                    <div class="price-tag">
+                                        <span class="price">3500 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="مظبي">
+                                <div class="card-body">
+                                    <h5 class="card-title">مظبي</h5>
+                                    <p class="card-text">لحم مظبي مطبوخ بالطريقة التقليدية مع الأرز</p>
+                                    <div class="price-tag">
+                                        <span class="price">3200 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- الشباتي والخبز -->
+                <div class="menu-category mb-5">
+                    <h3 class="category-title text-center mb-4">
+                        <i class="fas fa-bread-slice text-warning me-2"></i>
+                        الشباتي والخبز
+                    </h3>
+                    <div class="row">
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1586444248902-2f64eddc13df?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="شباتي">
+                                <div class="card-body">
+                                    <h5 class="card-title">شباتي</h5>
+                                    <p class="card-text">خبز شباتي طازج ومحضر يومياً</p>
+                                    <div class="price-tag">
+                                        <span class="price">200 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="خبز تنور">
+                                <div class="card-body">
+                                    <h5 class="card-title">خبز تنور</h5>
+                                    <p class="card-text">خبز تنور يمني أصيل مخبوز على الطريقة التقليدية</p>
+                                    <div class="price-tag">
+                                        <span class="price">150 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="خبز لحوح">
+                                <div class="card-body">
+                                    <h5 class="card-title">خبز لحوح</h5>
+                                    <p class="card-text">خبز لحوح يمني تقليدي طري ولذيذ</p>
+                                    <div class="price-tag">
+                                        <span class="price">300 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- الفطور -->
+                <div class="menu-category mb-5">
+                    <h3 class="category-title text-center mb-4">
+                        <i class="fas fa-egg text-warning me-2"></i>
+                        الفطور
+                    </h3>
+                    <div class="row">
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="فول وعيش">
+                                <div class="card-body">
+                                    <h5 class="card-title">فول وعيش</h5>
+                                    <p class="card-text">فول مدمس مع الخبز والسلطة والجبن</p>
+                                    <div class="price-tag">
+                                        <span class="price">800 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="بيض مقلي">
+                                <div class="card-body">
+                                    <h5 class="card-title">بيض مقلي</h5>
+                                    <p class="card-text">بيض مقلي مع الخبز والسلطة</p>
+                                    <div class="price-tag">
+                                        <span class="price">600 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="شكشوكة">
+                                <div class="card-body">
+                                    <h5 class="card-title">شكشوكة</h5>
+                                    <p class="card-text">بيض مطبوخ بالطماطم والفلفل والبصل</p>
+                                    <div class="price-tag">
+                                        <span class="price">900 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- المعصوب -->
+                <div class="menu-category mb-5">
+                    <h3 class="category-title text-center mb-4">
+                        <i class="fas fa-cookie-bite text-warning me-2"></i>
+                        المعصوب
+                    </h3>
+                    <div class="row">
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="معصوب موز">
+                                <div class="card-body">
+                                    <h5 class="card-title">معصوب موز</h5>
+                                    <p class="card-text">معصوب بالموز والعسل والقشطة</p>
+                                    <div class="price-tag">
+                                        <span class="price">1200 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="معصوب تمر">
+                                <div class="card-body">
+                                    <h5 class="card-title">معصوب تمر</h5>
+                                    <p class="card-text">معصوب بالتمر والعسل والقشطة</p>
+                                    <div class="price-tag">
+                                        <span class="price">1000 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="معصوب مشكل">
+                                <div class="card-body">
+                                    <h5 class="card-title">معصوب مشكل</h5>
+                                    <p class="card-text">معصوب بالموز والتمر والعسل والقشطة</p>
+                                    <div class="price-tag">
+                                        <span class="price">1500 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- العريكة -->
+                <div class="menu-category mb-5">
+                    <h3 class="category-title text-center mb-4">
+                        <i class="fas fa-birthday-cake text-warning me-2"></i>
+                        العريكة
+                    </h3>
+                    <div class="row">
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="عريكة تقليدية">
+                                <div class="card-body">
+                                    <h5 class="card-title">عريكة تقليدية</h5>
+                                    <p class="card-text">عريكة يمنية أصيلة بالعسل والسمن البلدي</p>
+                                    <div class="price-tag">
+                                        <span class="price">1800 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="عريكة بالموز">
+                                <div class="card-body">
+                                    <h5 class="card-title">عريكة بالموز</h5>
+                                    <p class="card-text">عريكة مع الموز والعسل والقشطة</p>
+                                    <div class="price-tag">
+                                        <span class="price">2000 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="عريكة بالتمر">
+                                <div class="card-body">
+                                    <h5 class="card-title">عريكة بالتمر</h5>
+                                    <p class="card-text">عريكة مع التمر والعسل والسمن البلدي</p>
+                                    <div class="price-tag">
+                                        <span class="price">1900 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- المشروبات -->
+                <div class="menu-category mb-5">
+                    <h3 class="category-title text-center mb-4">
+                        <i class="fas fa-coffee text-warning me-2"></i>
+                        المشروبات
+                    </h3>
+                    <div class="row">
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="شاي أدني">
+                                <div class="card-body">
+                                    <h5 class="card-title">شاي أدني</h5>
+                                    <p class="card-text">شاي أدني يمني أصيل بالحليب والهيل</p>
+                                    <div class="price-tag">
+                                        <span class="price">300 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="قهوة عربية">
+                                <div class="card-body">
+                                    <h5 class="card-title">قهوة عربية</h5>
+                                    <p class="card-text">قهوة عربية أصيلة بالهيل والزعفران</p>
+                                    <div class="price-tag">
+                                        <span class="price">400 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1553909489-cd47e0ef937f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="عصير طازج">
+                                <div class="card-body">
+                                    <h5 class="card-title">عصير طازج</h5>
+                                    <p class="card-text">عصائر طازجة متنوعة (برتقال، مانجو، جوافة)</p>
+                                    <div class="price-tag">
+                                        <span class="price">500 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="مشروبات غازية">
+                                <div class="card-body">
+                                    <h5 class="card-title">مشروبات غازية</h5>
+                                    <p class="card-text">مشروبات غازية متنوعة باردة</p>
+                                    <div class="price-tag">
+                                        <span class="price">250 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <img src="https://images.unsplash.com/photo-1523362628745-0c100150b504?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                     class="card-img-top" alt="ماء">
+                                <div class="card-body">
+                                    <h5 class="card-title">ماء</h5>
+                                    <p class="card-text">مياه معدنية طبيعية</p>
+                                    <div class="price-tag">
+                                        <span class="price">150 ريال</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">تواصل معنا / احجز طاولتك</h2>
+                <p class="lead">نحن في خدمتكم دائماً</p>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-8 mb-4">
+                    <div class="contact-form bg-white p-4 rounded shadow">
+                        <h4 class="mb-4">نموذج الحجز والتواصل</h4>
+                        <form>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="name" class="form-label">الاسم الكامل</label>
+                                    <input type="text" class="form-control" id="name" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="phone" class="form-label">رقم الهاتف</label>
+                                    <input type="tel" class="form-control" id="phone" required>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="email" class="form-label">البريد الإلكتروني</label>
+                                    <input type="email" class="form-control" id="email">
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="guests" class="form-label">عدد الأشخاص</label>
+                                    <select class="form-control" id="guests">
+                                        <option value="1">شخص واحد</option>
+                                        <option value="2">شخصان</option>
+                                        <option value="3">3 أشخاص</option>
+                                        <option value="4">4 أشخاص</option>
+                                        <option value="5">5 أشخاص</option>
+                                        <option value="6+">أكثر من 6 أشخاص</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="date" class="form-label">تاريخ الحجز</label>
+                                    <input type="date" class="form-control" id="date">
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="time" class="form-label">وقت الحجز</label>
+                                    <input type="time" class="form-control" id="time">
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label">رسالة أو طلبات خاصة</label>
+                                <textarea class="form-control" id="message" rows="4" placeholder="اكتب رسالتك أو أي طلبات خاصة هنا..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-lg w-100">
+                                <i class="fas fa-paper-plane me-2"></i>
+                                إرسال الطلب
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="contact-info">
+                        <div class="info-card bg-white p-4 rounded shadow mb-4">
+                            <h5 class="mb-3">
+                                <i class="fas fa-map-marker-alt text-primary me-2"></i>
+                                العنوان
+                            </h5>
+                            <p>شارع الستين، حي الحصبة<br>صنعاء، اليمن</p>
+                        </div>
+
+                        <div class="info-card bg-white p-4 rounded shadow mb-4">
+                            <h5 class="mb-3">
+                                <i class="fas fa-phone text-primary me-2"></i>
+                                أرقام التواصل
+                            </h5>
+                            <p>
+                                <strong>الهاتف الرئيسي:</strong><br>
+                                +967 1 234567<br><br>
+                                <strong>الجوال:</strong><br>
+                                +967 777 123456<br>
+                                +967 733 123456
+                            </p>
+                        </div>
+
+                        <div class="info-card bg-white p-4 rounded shadow mb-4">
+                            <h5 class="mb-3">
+                                <i class="fas fa-clock text-primary me-2"></i>
+                                ساعات العمل
+                            </h5>
+                            <p>
+                                <strong>السبت - الخميس:</strong><br>
+                                8:00 ص - 12:00 م<br><br>
+                                <strong>الجمعة:</strong><br>
+                                2:00 م - 12:00 م
+                            </p>
+                        </div>
+
+                        <div class="info-card bg-white p-4 rounded shadow">
+                            <h5 class="mb-3">
+                                <i class="fas fa-envelope text-primary me-2"></i>
+                                البريد الإلكتروني
+                            </h5>
+                            <p>info@maribstars.com<br>reservations@maribstars.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Google Map -->
+            <div class="row mt-5">
+                <div class="col-12">
+                    <div class="map-container">
+                        <h4 class="mb-3 text-center">موقعنا على الخريطة</h4>
+                        <div class="map-placeholder bg-secondary rounded" style="height: 400px; display: flex; align-items: center; justify-content: center;">
+                            <div class="text-center text-white">
+                                <i class="fas fa-map-marked-alt fa-3x mb-3"></i>
+                                <p class="lead">خريطة Google - موقع المطعم</p>
+                                <p>شارع الستين، حي الحصبة، صنعاء</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <div class="footer-brand">
+                        <h5 class="mb-2">
+                            <i class="fas fa-star text-warning me-2"></i>
+                            مطعم نجوم سد مأرب
+                        </h5>
+                        <p class="mb-0">أشهى الأطباق اليمنية الأصيلة</p>
+                    </div>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="social-links mb-3">
+                        <a href="#" class="text-white me-3">
+                            <i class="fab fa-facebook-f fa-lg"></i>
+                        </a>
+                        <a href="#" class="text-white me-3">
+                            <i class="fab fa-instagram fa-lg"></i>
+                        </a>
+                        <a href="#" class="text-white me-3">
+                            <i class="fab fa-twitter fa-lg"></i>
+                        </a>
+                        <a href="#" class="text-white me-3">
+                            <i class="fab fa-whatsapp fa-lg"></i>
+                        </a>
+                        <a href="#" class="text-white">
+                            <i class="fab fa-telegram fa-lg"></i>
+                        </a>
+                    </div>
+                    <p class="mb-0">&copy; 2024 مطعم نجوم سد مأرب. جميع الحقوق محفوظة.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
+
